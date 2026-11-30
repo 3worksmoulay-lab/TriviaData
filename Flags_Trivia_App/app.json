@@ -4,8 +4,8 @@
   "defaultLanguage": "En",
   "supportedLanguages": ["En", "Es", "Fr", "Ar"],
   "directories": {
-    "app": "NewFlagsApp",
-    "appAssets": "NewFlagsApp/assets",
+    "app": "Flags_Trivia_App",
+    "appAssets": "Flags_Trivia_App/assets",
     "commons": "Commons",
     "audio": "Commons/Audio",
     "backgrounds": "Commons/Backgrounds",

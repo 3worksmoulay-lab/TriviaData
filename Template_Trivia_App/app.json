@@ -1,0 +1,28 @@
+{
+  "appId": "{{APP_ID}}",
+  "storageKey": "{{STORAGE_KEY}}",
+  "appName": "{{APP_TITLE}}",
+  "version": "1.0",
+  "defaultLanguage": "En",
+  "supportedLanguages": ["En", "Es", "Fr", "Ar"],
+  "directories": {
+    "app": "{{APP_DIR}}",
+    "appAssets": "{{APP_ASSETS_DIR}}",
+    "commons": "{{COMMONS_DIR}}",
+    "audio": "{{AUDIO_DIR}}",
+    "backgrounds": "{{BACKGROUNDS_DIR}}",
+    "langFlags": "{{LANG_FLAGS_DIR}}",
+    "achievements": "{{ACHIEVEMENTS_DIR}}",
+    "bonusGamesIcons": "{{BONUS_ICONS_DIR}}",
+    "missionsIcons": "{{MISSIONS_ICONS_DIR}}",
+    "rewards": "{{REWARDS_DIR}}",
+    "topics": "{{TOPICS_DIR}}"
+  },
+  "assets": {
+    "appIcon": "{{APP_ICON_FILE}}",
+    "favIcon": "{{FAVICON_FILE}}",
+    "ambientMusic": "{{AMBIENT_MUSIC_FILE}}",
+    "flyingIcons": ["{{FLYING_ICON_1}}", "{{FLYING_ICON_2}}", "{{FLYING_ICON_3}}", "{{FLYING_ICON_4}}", "{{FLYING_ICON_5}}", "{{FLYING_ICON_6}}"]
+  },
+  "selectedTopics": ["{{TOPIC_SLUG}}"]
+}
